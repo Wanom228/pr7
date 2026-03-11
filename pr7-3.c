@@ -32,7 +32,7 @@ int main(){
         scanf("%f", &students[i].gpa); 
     }
     for (int i = 0; i < n; i++){
-            printf("%s %.2f\n", students[i].name, students[i].gpa);
+            printf("%s %.2f\n", &students[i].name, students[i].gpa);
     }
 
     float avg = average_gpa(students, n);
