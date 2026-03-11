@@ -6,10 +6,6 @@ struct Student{
     float gpa;
 };
 
-void print_student(struct Student s)
-{
-    printf("%s %.2f\n", s.name, s.gpa);
-};
 
 float average_gpa(struct Student arr[], int n){
     float sum = 0;
